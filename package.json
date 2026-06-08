@@ -1,0 +1,19 @@
+{
+  "name": "taskweathersync-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@11.0.9",
+  "scripts": {
+    "dev": "pnpm --parallel --filter @taskweathersync/mobile --filter @taskweathersync/admin dev",
+    "dev:mobile": "pnpm --filter @taskweathersync/mobile dev",
+    "dev:admin": "pnpm --filter @taskweathersync/admin dev",
+    "build": "pnpm -r build",
+    "build:mobile": "pnpm --filter @taskweathersync/mobile build",
+    "build:admin": "pnpm --filter @taskweathersync/admin build",
+    "lint": "pnpm -r lint",
+    "lint:mobile": "pnpm --filter @taskweathersync/mobile lint",
+    "lint:admin": "pnpm --filter @taskweathersync/admin lint",
+    "start:mobile": "pnpm --filter @taskweathersync/mobile start",
+    "start:admin": "pnpm --filter @taskweathersync/admin start"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "@taskweathersync/mobile",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@capacitor-community/sqlite": "^7.0.0",
+    "@capacitor/android": "^7.0.1",
+    "@capacitor/core": "^7.0.1",
+    "@capacitor/preferences": "^7.0.0",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@fontsource/poppins": "^5.1.1",
+    "@iconify/react": "^5.2.0",
+    "@mui/icons-material": "^6.4.0",
+    "@mui/material": "^6.3.1",
+    "@mui/x-date-pickers": "^7.24.0",
+    "@taskweathersync/shared": "workspace:*",
+    "axios": "^1.7.9",
+    "date-fns": "^4.1.0",
+    "date-fns-tz": "^3.2.0",
+    "dayjs": "^1.11.13",
+    "framer-motion": "^11.18.0",
+    "lucide-react": "^0.473.0",
+    "mapbox-gl": "^3.9.3",
+    "next": "15.5.18",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-hot-toast": "^2.5.1",
+    "react-pull-to-refresh": "^2.0.1",
+    "uuid": "^11.0.5"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.6.6",
+    "@eslint/eslintrc": "^3",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.18",
+    "webdriverio": "^9.11.0"
+  }
+}

@@ -1,0 +1,13 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+
+overrides:
+  postcss: 8.5.10
+  next-auth>uuid: 11.1.1
+
+allowBuilds:
+  edgedriver: true
+  geckodriver: true
+  sharp: true
+  unrs-resolver: true
